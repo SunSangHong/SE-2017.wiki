@@ -24,12 +24,12 @@ _3. Calendar-view_
 
 ### Feature 1 : Add-view
 
-[Add-view Sample](SE-2017/Add-view-Sample.png)
+[Add-view Sample](https://github.com/SunSangHong/SE-2017/blob/master/Add-view-Sample.png)
 
 ### Feature 2 : List-view
 
-[List-view Sample](SE-2017/List-view-Sample.png)
+[List-view Sample](https://github.com/SunSangHong/SE-2017/blob/master/List-view-Sample.png)
 
 ### Feature 3 : Calendar-view
 
-[Calendar-view Sample](SE-2017/Calendar-view-Sample.png)
+[Calendar-view Sample](https://github.com/SunSangHong/SE-2017/blob/master/Calendar-view-Sample.png)
