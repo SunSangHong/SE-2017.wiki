@@ -24,8 +24,12 @@ _3. Calendar-view_
 
 ### Feature 1 : Add-view
 
-[Add-view Sample](https://github.com/)
+[Add-view Sample](SE-2017/Add-view-Sample.png)
 
 ### Feature 2 : List-view
 
+[List-view Sample](SE-2017/List-view-Sample.png)
+
 ### Feature 3 : Calendar-view
+
+[Calendar-view Sample](SE-2017/Calendar-view-Sample.png)
